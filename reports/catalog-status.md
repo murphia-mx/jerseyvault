@@ -1,20 +1,20 @@
 # Estado del catálogo
 
-Actualizado: 2026-12-03T05:15:48.994Z · Productos: 2852 · En tienda: 2612 · Retirados: 240
+Actualizado: 2026-12-03T19:01:09.538Z · Productos: 2852 · En tienda: 2612 · Retirados: 240
 
 | Estado | Productos | En tienda |
 |---|---:|---:|
 | Sano | 2608 | 2608 |
 | Miniatura reparada con otra foto del álbum | 4 | 4 |
-| Álbum eliminado en Yupoo (pendiente de confirmar a las 24 h) | 1 | 0 |
+| Álbum eliminado en Yupoo (pendiente de confirmar a las 24 h) | 0 | 0 |
 | Álbum sin ninguna foto válida (pendiente de confirmar a las 24 h) | 0 | 0 |
-| No disponible (confirmado en 2 revisiones) | 239 | 0 |
+| No disponible (confirmado en 2 revisiones) | 240 | 0 |
 | Error temporal (se reintentará; sigue visible) | 0 | 0 |
 | Sin revisar | 0 | 0 |
 
 ## Última ejecución
 
-Resultado: **ok** · Revisados: 250/250 · Peticiones: 500 · Problemas nuevos: 0 · Confirmados: 0 · Reparados: 0 · Restaurados: 0 · Retirados: 0 · Retiradas suspendidas: 0
+Resultado: **ok** · Revisados: 250/250 · Peticiones: 498 · Problemas nuevos: 0 · Confirmados: 1 · Reparados: 0 · Restaurados: 0 · Retirados: 0 · Retiradas suspendidas: 0
 
 
 ## Productos afectados
@@ -25,7 +25,6 @@ Resultado: **ok** · Revisados: 250/250 · Peticiones: 500 · Problemas nuevos: 
 | 379 | 243939221 | Barcelona 26/27 Third Away Player Version Jersey S-4XL | Miniatura reparada con otra foto del álbum | Sí | 2026-10-20T10:14:07.679Z | http_404 |
 | 1207 | 244623738 | RC Lens 26/27 Home Jersey S-4XL | Miniatura reparada con otra foto del álbum | Sí | 2026-10-16T06:36:00.232Z | http_404 |
 | 2021 | 188798968 | Retro Inter Milan 92/94 third away S-XXL | Miniatura reparada con otra foto del álbum | Sí | 2026-11-23T16:13:17.370Z | known_placeholder_hash |
-| 764 | 237393400 | Real Madrid 26/27 Special Edition Player Version - Maroon Jersey S-XXL | Álbum eliminado en Yupoo (pendiente de confirmar a las 24 h) | No | 2026-12-02T14:32:20.583Z | album_deleted |
 | 1 | 229872934 | Augsburg 25/26 Fourth Away Jersey S-4XL | No disponible (confirmado en 2 revisiones) | No | 2026-10-16T06:28:21.328Z | album_deleted |
 | 2 | 229873009 | Augsburg 25/26 Special Edition Navy Blue Jersey S-4XL | No disponible (confirmado en 2 revisiones) | No | 2026-10-16T06:28:23.053Z | album_deleted |
 | 3 | 223115736 | Augsburg 25/26 Third Away Jersey S-4XL | No disponible (confirmado en 2 revisiones) | No | 2026-10-16T06:22:12.970Z | album_deleted |
@@ -115,6 +114,7 @@ Resultado: **ok** · Revisados: 250/250 · Peticiones: 500 · Problemas nuevos: 
 | 679 | 167394762 | 24/25 Player Real Madrid Third Away S-3XL | No disponible (confirmado en 2 revisiones) | No | 2026-10-16T05:19:26.043Z | album_deleted |
 | 680 | 183471190 | 24/25 Real Madrid  Green and black special edition Jersey S-4XL | No disponible (confirmado en 2 revisiones) | No | 2026-10-16T05:24:19.383Z | album_deleted |
 | 748 | 212308797 | Real Madrid 25/26 Player Version Jersey S-3XL | No disponible (confirmado en 2 revisiones) | No | 2026-10-16T05:44:50.126Z | album_deleted |
+| 764 | 237393400 | Real Madrid 26/27 Special Edition Player Version - Maroon Jersey S-XXL | No disponible (confirmado en 2 revisiones) | No | 2026-12-02T14:32:20.583Z | album_deleted |
 | 777 | 110372846 | Retro 97-98 Real Madrid Champions League 7 Champions Commemorative Edition S-XXL | No disponible (confirmado en 2 revisiones) | No | 2026-10-16T06:47:40.288Z | album_deleted |
 | 821 | 153811109 | 23/24 Long sleeve Real Madrid away S-3XL | No disponible (confirmado en 2 revisiones) | No | 2026-10-16T05:16:52.936Z | album_deleted |
 | 822 | 153811093 | 23/24 Long sleeve Real Madrid third away S-3XL | No disponible (confirmado en 2 revisiones) | No | 2026-10-16T05:16:51.377Z | album_deleted |

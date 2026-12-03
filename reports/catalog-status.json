@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-03T05:15:48.994Z",
+  "generatedAt": "2026-12-03T19:01:09.538Z",
   "totalProducts": 2852,
   "visibleProducts": 2612,
   "byStatus": {
     "ok": 2608,
     "repaired": 4,
-    "suspect_deleted": 1,
+    "suspect_deleted": 0,
     "suspect_no_images": 0,
-    "unavailable": 239,
+    "unavailable": 240,
     "error": 0,
     "unchecked": 0
   },
@@ -21,17 +21,18 @@
     "unchecked": 0
   },
   "lastRun": {
-    "startedAt": "2026-12-03T05:02:35.986Z",
-    "finishedAt": "2026-12-03T05:15:48.994Z",
+    "startedAt": "2026-12-03T18:49:34.704Z",
+    "finishedAt": "2026-12-03T19:01:09.538Z",
     "outcome": "ok",
     "selected": 250,
     "checked": 250,
-    "requests": 500,
+    "requests": 498,
     "observations": {
-      "exists_valid": 250
+      "deleted": 2,
+      "exists_valid": 248
     },
     "newProblems": 0,
-    "confirmed": 0,
+    "confirmed": 1,
     "repaired": 0,
     "restored": 0,
     "hidden": 0,
@@ -861,7 +862,7 @@
       "id": 764,
       "albumId": "237393400",
       "nombre": "Real Madrid 26/27 Special Edition Player Version - Maroon Jersey S-XXL",
-      "status": "suspect_deleted",
+      "status": "unavailable",
       "visible": false,
       "since": "2026-12-02T14:32:20.583Z",
       "detail": "album_deleted"
