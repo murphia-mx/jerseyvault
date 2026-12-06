@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T14:37:55.691Z",
+  "generatedAt": "2026-12-06T23:35:40.466Z",
   "totalProducts": 2852,
   "visibleProducts": 2612,
   "byStatus": {
@@ -21,8 +21,8 @@
     "unchecked": 0
   },
   "lastRun": {
-    "startedAt": "2026-12-06T14:26:02.317Z",
-    "finishedAt": "2026-12-06T14:37:55.691Z",
+    "startedAt": "2026-12-06T23:24:02.216Z",
+    "finishedAt": "2026-12-06T23:35:40.466Z",
     "outcome": "ok",
     "selected": 250,
     "checked": 250,
