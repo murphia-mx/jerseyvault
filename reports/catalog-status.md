@@ -1,6 +1,6 @@
 # Estado del catálogo
 
-Actualizado: 2026-12-08T05:53:31.289Z · Productos: 2852 · En tienda: 2612 · Retirados: 240
+Actualizado: 2026-12-08T16:55:43.655Z · Productos: 2852 · En tienda: 2612 · Retirados: 240
 
 | Estado | Productos | En tienda |
 |---|---:|---:|
