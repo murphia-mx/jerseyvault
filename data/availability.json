@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T20:28:37.175Z",
+  "updatedAt": "2026-12-20T10:58:21.231Z",
   "albums": {
     "14531062": {
       "status": "ok",
@@ -143,8 +143,8 @@
       "hidden": false,
       "consecutiveErrors": 0,
       "history": [],
-      "lastCheckedAt": "2026-12-15T13:35:26.898Z",
-      "lastOkAt": "2026-12-15T13:35:26.898Z"
+      "lastCheckedAt": "2026-12-20T10:58:09.323Z",
+      "lastOkAt": "2026-12-20T10:58:09.323Z"
     },
     "81517243": {
       "status": "ok",
@@ -774,7 +774,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:27.848Z",
+      "lastCheckedAt": "2026-12-20T10:57:21.820Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:43:09.524Z",
       "hiddenReason": "album_deleted",
@@ -800,7 +800,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:29.975Z",
+      "lastCheckedAt": "2026-12-20T10:57:23.336Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:43:10.826Z",
       "hiddenReason": "album_deleted",
@@ -1027,8 +1027,8 @@
       "hidden": false,
       "consecutiveErrors": 0,
       "history": [],
-      "lastCheckedAt": "2026-12-15T13:35:33.468Z",
-      "lastOkAt": "2026-12-15T13:35:33.468Z"
+      "lastCheckedAt": "2026-12-20T10:58:12.315Z",
+      "lastOkAt": "2026-12-20T10:58:12.315Z"
     },
     "90327128": {
       "status": "ok",
@@ -1074,7 +1074,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:30.609Z",
+      "lastCheckedAt": "2026-12-20T10:57:24.588Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:44:47.691Z",
       "hiddenReason": "album_deleted",
@@ -1364,7 +1364,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:31.858Z",
+      "lastCheckedAt": "2026-12-20T10:57:26.164Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:46:20.893Z",
       "hiddenReason": "album_deleted",
@@ -1398,7 +1398,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:33.140Z",
+      "lastCheckedAt": "2026-12-20T10:57:27.512Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:46:25.240Z",
       "hiddenReason": "album_deleted",
@@ -1424,7 +1424,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:35.173Z",
+      "lastCheckedAt": "2026-12-20T10:57:28.888Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:46:26.750Z",
       "hiddenReason": "album_deleted",
@@ -1546,7 +1546,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:36.723Z",
+      "lastCheckedAt": "2026-12-20T10:57:30.372Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:47:02.368Z",
       "hiddenReason": "album_deleted",
@@ -1572,7 +1572,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:37.831Z",
+      "lastCheckedAt": "2026-12-20T10:57:31.910Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:47:03.704Z",
       "hiddenReason": "album_deleted",
@@ -1598,7 +1598,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:39.219Z",
+      "lastCheckedAt": "2026-12-20T10:57:33.427Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:47:04.912Z",
       "hiddenReason": "album_deleted",
@@ -1765,7 +1765,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:40.568Z",
+      "lastCheckedAt": "2026-12-20T10:57:34.907Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:47:37.169Z",
       "hiddenReason": "album_deleted",
@@ -1964,7 +1964,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:41.736Z",
+      "lastCheckedAt": "2026-12-20T10:57:36.827Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:47:40.288Z",
       "hiddenReason": "album_deleted",
@@ -2179,7 +2179,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:43.722Z",
+      "lastCheckedAt": "2026-12-20T10:57:37.611Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:47:40.621Z",
       "hiddenReason": "album_deleted",
@@ -2362,7 +2362,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:44.909Z",
+      "lastCheckedAt": "2026-12-20T10:57:39.117Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:47:42.165Z",
       "hiddenReason": "album_deleted",
@@ -2401,7 +2401,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:46.093Z",
+      "lastCheckedAt": "2026-12-20T10:57:40.602Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:47:44.364Z",
       "hiddenReason": "album_deleted",
@@ -2684,8 +2684,8 @@
       "hidden": false,
       "consecutiveErrors": 0,
       "history": [],
-      "lastCheckedAt": "2026-12-15T13:35:41.892Z",
-      "lastOkAt": "2026-12-15T13:35:41.892Z"
+      "lastCheckedAt": "2026-12-20T10:58:15.304Z",
+      "lastOkAt": "2026-12-20T10:58:15.304Z"
     },
     "128491821": {
       "status": "ok",
@@ -3035,7 +3035,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:11.621Z",
+      "lastCheckedAt": "2026-12-20T10:51:13.254Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:10:51.476Z",
       "hiddenReason": "album_deleted",
@@ -3093,7 +3093,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:12.626Z",
+      "lastCheckedAt": "2026-12-20T10:51:13.612Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:11:04.210Z",
       "hiddenReason": "album_deleted",
@@ -3135,7 +3135,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:14.110Z",
+      "lastCheckedAt": "2026-12-20T10:51:14.842Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:11:11.902Z",
       "hiddenReason": "album_deleted",
@@ -3401,7 +3401,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:15.377Z",
+      "lastCheckedAt": "2026-12-20T10:51:16.417Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:12:35.740Z",
       "hiddenReason": "album_deleted",
@@ -3427,7 +3427,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:16.837Z",
+      "lastCheckedAt": "2026-12-20T10:51:18.699Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:12:37.260Z",
       "hiddenReason": "album_deleted",
@@ -3485,7 +3485,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:18.301Z",
+      "lastCheckedAt": "2026-12-20T10:51:19.232Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:12:49.501Z",
       "hiddenReason": "album_deleted",
@@ -3599,7 +3599,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:20.374Z",
+      "lastCheckedAt": "2026-12-20T10:51:23.407Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:13:24.340Z",
       "hiddenReason": "album_deleted",
@@ -3697,7 +3697,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:21.495Z",
+      "lastCheckedAt": "2026-12-20T10:51:23.743Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:13:51.930Z",
       "hiddenReason": "album_deleted",
@@ -3787,7 +3787,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:22.805Z",
+      "lastCheckedAt": "2026-12-20T10:51:25.004Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:14:15.135Z",
       "hiddenReason": "album_deleted",
@@ -4077,7 +4077,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:24.139Z",
+      "lastCheckedAt": "2026-12-20T10:51:28.117Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:16:51.377Z",
       "hiddenReason": "album_deleted",
@@ -4103,7 +4103,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:26.350Z",
+      "lastCheckedAt": "2026-12-20T10:51:28.465Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:16:52.936Z",
       "hiddenReason": "album_deleted",
@@ -4129,7 +4129,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:26.972Z",
+      "lastCheckedAt": "2026-12-20T10:51:30.006Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:16:54.273Z",
       "hiddenReason": "album_deleted",
@@ -4155,7 +4155,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:28.339Z",
+      "lastCheckedAt": "2026-12-20T10:51:33.556Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:16:56.479Z",
       "hiddenReason": "album_deleted",
@@ -4261,7 +4261,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:29.744Z",
+      "lastCheckedAt": "2026-12-20T10:51:33.916Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:17:21.958Z",
       "hiddenReason": "album_deleted",
@@ -4303,7 +4303,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:31.348Z",
+      "lastCheckedAt": "2026-12-20T10:51:35.253Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:17:26.488Z",
       "hiddenReason": "album_deleted",
@@ -4385,7 +4385,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:32.549Z",
+      "lastCheckedAt": "2026-12-20T10:51:36.658Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:17:47.658Z",
       "hiddenReason": "album_deleted",
@@ -4411,7 +4411,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:34.399Z",
+      "lastCheckedAt": "2026-12-20T10:51:37.948Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:17:48.628Z",
       "hiddenReason": "album_deleted",
@@ -4437,7 +4437,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:35.122Z",
+      "lastCheckedAt": "2026-12-20T10:51:39.505Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:17:50.167Z",
       "hiddenReason": "album_deleted",
@@ -4463,7 +4463,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:36.669Z",
+      "lastCheckedAt": "2026-12-20T10:51:40.951Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:17:51.528Z",
       "hiddenReason": "album_deleted",
@@ -4489,7 +4489,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:38.017Z",
+      "lastCheckedAt": "2026-12-20T10:51:42.200Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:17:52.895Z",
       "hiddenReason": "album_deleted",
@@ -4515,7 +4515,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:39.678Z",
+      "lastCheckedAt": "2026-12-20T10:51:43.708Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:17:54.278Z",
       "hiddenReason": "album_deleted",
@@ -4541,7 +4541,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:40.870Z",
+      "lastCheckedAt": "2026-12-20T10:51:45.142Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:17:55.702Z",
       "hiddenReason": "album_deleted",
@@ -4567,7 +4567,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:42.317Z",
+      "lastCheckedAt": "2026-12-20T10:51:47.089Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:17:56.823Z",
       "hiddenReason": "album_deleted",
@@ -4617,7 +4617,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:43.565Z",
+      "lastCheckedAt": "2026-12-20T10:52:00.287Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:18:07.023Z",
       "hiddenReason": "album_deleted",
@@ -4643,7 +4643,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:45.134Z",
+      "lastCheckedAt": "2026-12-20T10:52:00.622Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:18:08.127Z",
       "hiddenReason": "album_deleted",
@@ -4693,7 +4693,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:46.535Z",
+      "lastCheckedAt": "2026-12-20T10:52:02.420Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:18:17.490Z",
       "hiddenReason": "album_deleted",
@@ -4727,7 +4727,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:48.097Z",
+      "lastCheckedAt": "2026-12-20T10:52:04.840Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:18:21.850Z",
       "hiddenReason": "album_deleted",
@@ -4801,7 +4801,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:49.659Z",
+      "lastCheckedAt": "2026-12-20T10:52:05.179Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:18:40.133Z",
       "hiddenReason": "album_deleted",
@@ -4827,7 +4827,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:51.154Z",
+      "lastCheckedAt": "2026-12-20T10:52:06.507Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:18:40.862Z",
       "hiddenReason": "album_deleted",
@@ -4909,7 +4909,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:52.613Z",
+      "lastCheckedAt": "2026-12-20T10:52:07.916Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:19:01.993Z",
       "hiddenReason": "album_deleted",
@@ -4999,7 +4999,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:54.082Z",
+      "lastCheckedAt": "2026-12-20T10:52:09.192Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:19:26.043Z",
       "hiddenReason": "album_deleted",
@@ -5025,7 +5025,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:55.304Z",
+      "lastCheckedAt": "2026-12-20T10:52:12.251Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:19:27.115Z",
       "hiddenReason": "album_deleted",
@@ -5051,7 +5051,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:56.799Z",
+      "lastCheckedAt": "2026-12-20T10:52:13.201Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:19:28.635Z",
       "hiddenReason": "album_deleted",
@@ -5077,7 +5077,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:58.094Z",
+      "lastCheckedAt": "2026-12-20T10:52:14.891Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:19:30.115Z",
       "hiddenReason": "album_deleted",
@@ -5103,7 +5103,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:45:59.319Z",
+      "lastCheckedAt": "2026-12-20T10:52:15.497Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:19:31.466Z",
       "hiddenReason": "album_deleted",
@@ -5161,7 +5161,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:00.720Z",
+      "lastCheckedAt": "2026-12-20T10:52:17.043Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:19:44.048Z",
       "hiddenReason": "album_deleted",
@@ -5187,7 +5187,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:02.001Z",
+      "lastCheckedAt": "2026-12-20T10:52:18.407Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:19:45.775Z",
       "hiddenReason": "album_deleted",
@@ -5229,7 +5229,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:03.465Z",
+      "lastCheckedAt": "2026-12-20T10:52:21.019Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:19:50.326Z",
       "hiddenReason": "album_deleted",
@@ -5255,7 +5255,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:04.955Z",
+      "lastCheckedAt": "2026-12-20T10:52:21.938Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:19:50.975Z",
       "hiddenReason": "album_deleted",
@@ -5313,7 +5313,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:06.240Z",
+      "lastCheckedAt": "2026-12-20T10:52:23.324Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:03.876Z",
       "hiddenReason": "album_deleted",
@@ -5355,7 +5355,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:07.771Z",
+      "lastCheckedAt": "2026-12-20T10:52:24.784Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:10.857Z",
       "hiddenReason": "album_deleted",
@@ -5381,7 +5381,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:09.299Z",
+      "lastCheckedAt": "2026-12-20T10:52:25.724Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:12.520Z",
       "hiddenReason": "album_deleted",
@@ -5407,7 +5407,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:10.868Z",
+      "lastCheckedAt": "2026-12-20T10:52:26.756Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:13.092Z",
       "hiddenReason": "album_deleted",
@@ -5433,7 +5433,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:12.051Z",
+      "lastCheckedAt": "2026-12-20T10:52:28.214Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:14.782Z",
       "hiddenReason": "album_deleted",
@@ -5459,7 +5459,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:13.452Z",
+      "lastCheckedAt": "2026-12-20T10:52:30.519Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:16.634Z",
       "hiddenReason": "album_deleted",
@@ -5485,7 +5485,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:14.833Z",
+      "lastCheckedAt": "2026-12-20T10:52:31.042Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:17.461Z",
       "hiddenReason": "album_deleted",
@@ -5511,7 +5511,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:16.393Z",
+      "lastCheckedAt": "2026-12-20T10:52:32.621Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:18.992Z",
       "hiddenReason": "album_deleted",
@@ -5545,7 +5545,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:17.881Z",
+      "lastCheckedAt": "2026-12-20T10:52:45.519Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:23.494Z",
       "hiddenReason": "album_deleted",
@@ -5571,7 +5571,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:19.283Z",
+      "lastCheckedAt": "2026-12-20T10:52:47.041Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:24.885Z",
       "hiddenReason": "album_deleted",
@@ -5597,7 +5597,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:20.439Z",
+      "lastCheckedAt": "2026-12-20T10:52:47.372Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:26.458Z",
       "hiddenReason": "album_deleted",
@@ -5639,7 +5639,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:21.896Z",
+      "lastCheckedAt": "2026-12-20T10:52:48.854Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:32.474Z",
       "hiddenReason": "album_deleted",
@@ -5665,7 +5665,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:23.047Z",
+      "lastCheckedAt": "2026-12-20T10:52:50.163Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:33.903Z",
       "hiddenReason": "album_deleted",
@@ -5691,7 +5691,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:24.436Z",
+      "lastCheckedAt": "2026-12-20T10:52:51.630Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:35.730Z",
       "hiddenReason": "album_deleted",
@@ -5717,7 +5717,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:25.776Z",
+      "lastCheckedAt": "2026-12-20T10:52:53.105Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:37.081Z",
       "hiddenReason": "album_deleted",
@@ -5759,7 +5759,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:27.269Z",
+      "lastCheckedAt": "2026-12-20T10:52:54.583Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:43.947Z",
       "hiddenReason": "album_deleted",
@@ -5785,7 +5785,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:28.513Z",
+      "lastCheckedAt": "2026-12-20T10:52:56.105Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:46.153Z",
       "hiddenReason": "album_deleted",
@@ -5811,7 +5811,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:30.005Z",
+      "lastCheckedAt": "2026-12-20T10:52:57.443Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:47.041Z",
       "hiddenReason": "album_deleted",
@@ -5853,7 +5853,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:31.570Z",
+      "lastCheckedAt": "2026-12-20T10:52:58.928Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:54.086Z",
       "hiddenReason": "album_deleted",
@@ -5879,7 +5879,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:32.954Z",
+      "lastCheckedAt": "2026-12-20T10:53:00.574Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:20:55.467Z",
       "hiddenReason": "album_deleted",
@@ -5905,7 +5905,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:34.460Z",
+      "lastCheckedAt": "2026-12-20T10:53:01.927Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:02.926Z",
       "hiddenReason": "album_deleted",
@@ -5931,7 +5931,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:35.926Z",
+      "lastCheckedAt": "2026-12-20T10:53:03.186Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:03.424Z",
       "hiddenReason": "album_deleted",
@@ -5957,7 +5957,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:37.488Z",
+      "lastCheckedAt": "2026-12-20T10:53:04.466Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:04.977Z",
       "hiddenReason": "album_deleted",
@@ -5991,7 +5991,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:39.252Z",
+      "lastCheckedAt": "2026-12-20T10:53:05.738Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:08.854Z",
       "hiddenReason": "album_deleted",
@@ -6017,7 +6017,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:40.277Z",
+      "lastCheckedAt": "2026-12-20T10:53:07.148Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:10.144Z",
       "hiddenReason": "album_deleted",
@@ -6043,7 +6043,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:41.677Z",
+      "lastCheckedAt": "2026-12-20T10:53:08.652Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:12.079Z",
       "hiddenReason": "album_deleted",
@@ -6069,7 +6069,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:42.950Z",
+      "lastCheckedAt": "2026-12-20T10:53:10.219Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:13.399Z",
       "hiddenReason": "album_deleted",
@@ -6095,7 +6095,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:44.533Z",
+      "lastCheckedAt": "2026-12-20T10:53:11.643Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:14.529Z",
       "hiddenReason": "album_deleted",
@@ -6121,7 +6121,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:46.057Z",
+      "lastCheckedAt": "2026-12-20T10:53:12.963Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:15.771Z",
       "hiddenReason": "album_deleted",
@@ -6147,7 +6147,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:47.363Z",
+      "lastCheckedAt": "2026-12-20T10:53:14.494Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:17.740Z",
       "hiddenReason": "album_deleted",
@@ -6173,7 +6173,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:48.713Z",
+      "lastCheckedAt": "2026-12-20T10:53:16.039Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:19.500Z",
       "hiddenReason": "album_deleted",
@@ -6215,7 +6215,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:50.107Z",
+      "lastCheckedAt": "2026-12-20T10:53:17.617Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:25.833Z",
       "hiddenReason": "album_deleted",
@@ -6241,7 +6241,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:51.646Z",
+      "lastCheckedAt": "2026-12-20T10:53:19.118Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:27.378Z",
       "hiddenReason": "album_deleted",
@@ -6267,7 +6267,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:52.995Z",
+      "lastCheckedAt": "2026-12-20T10:53:20.543Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:28.793Z",
       "hiddenReason": "album_deleted",
@@ -6293,7 +6293,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:54.373Z",
+      "lastCheckedAt": "2026-12-20T10:53:22.108Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:29.894Z",
       "hiddenReason": "album_deleted",
@@ -6335,7 +6335,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:55.934Z",
+      "lastCheckedAt": "2026-12-20T10:53:23.307Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:36.817Z",
       "hiddenReason": "album_deleted",
@@ -6401,7 +6401,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:57.601Z",
+      "lastCheckedAt": "2026-12-20T10:53:24.540Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:52.542Z",
       "hiddenReason": "album_deleted",
@@ -6427,7 +6427,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:58.521Z",
+      "lastCheckedAt": "2026-12-20T10:53:25.831Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:21:53.786Z",
       "hiddenReason": "album_deleted",
@@ -6493,7 +6493,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:46:59.835Z",
+      "lastCheckedAt": "2026-12-20T10:53:27.437Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:09.452Z",
       "hiddenReason": "album_deleted",
@@ -6519,7 +6519,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:01.386Z",
+      "lastCheckedAt": "2026-12-20T10:53:28.631Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:11.002Z",
       "hiddenReason": "album_deleted",
@@ -6545,7 +6545,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:02.791Z",
+      "lastCheckedAt": "2026-12-20T10:53:29.780Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:12.548Z",
       "hiddenReason": "album_deleted",
@@ -6571,7 +6571,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:04.028Z",
+      "lastCheckedAt": "2026-12-20T10:53:31.280Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:13.524Z",
       "hiddenReason": "album_deleted",
@@ -6605,7 +6605,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:05.511Z",
+      "lastCheckedAt": "2026-12-20T10:53:47.948Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:17.885Z",
       "hiddenReason": "album_deleted",
@@ -6631,7 +6631,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:06.914Z",
+      "lastCheckedAt": "2026-12-20T10:53:49.052Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:19.307Z",
       "hiddenReason": "album_deleted",
@@ -6657,7 +6657,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:08.318Z",
+      "lastCheckedAt": "2026-12-20T10:53:50.250Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:20.805Z",
       "hiddenReason": "album_deleted",
@@ -6683,7 +6683,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:09.695Z",
+      "lastCheckedAt": "2026-12-20T10:53:51.573Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:21.652Z",
       "hiddenReason": "album_deleted",
@@ -6709,7 +6709,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:10.850Z",
+      "lastCheckedAt": "2026-12-20T10:53:53.778Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:23.085Z",
       "hiddenReason": "album_deleted",
@@ -6743,7 +6743,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:12.196Z",
+      "lastCheckedAt": "2026-12-20T10:53:54.187Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:27.737Z",
       "hiddenReason": "album_deleted",
@@ -6769,7 +6769,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:13.717Z",
+      "lastCheckedAt": "2026-12-20T10:53:56.723Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:28.982Z",
       "hiddenReason": "album_deleted",
@@ -6795,7 +6795,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:15.010Z",
+      "lastCheckedAt": "2026-12-20T10:53:57.048Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:29.945Z",
       "hiddenReason": "album_deleted",
@@ -6821,7 +6821,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:16.233Z",
+      "lastCheckedAt": "2026-12-20T10:53:58.522Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:31.292Z",
       "hiddenReason": "album_deleted",
@@ -6847,7 +6847,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:17.645Z",
+      "lastCheckedAt": "2026-12-20T10:53:59.754Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:33.068Z",
       "hiddenReason": "album_deleted",
@@ -6873,7 +6873,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:18.975Z",
+      "lastCheckedAt": "2026-12-20T10:54:01.282Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:33.834Z",
       "hiddenReason": "album_deleted",
@@ -6899,7 +6899,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:20.147Z",
+      "lastCheckedAt": "2026-12-20T10:54:02.682Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:35.305Z",
       "hiddenReason": "album_deleted",
@@ -6925,7 +6925,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:21.539Z",
+      "lastCheckedAt": "2026-12-20T10:54:04.260Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:36.852Z",
       "hiddenReason": "album_deleted",
@@ -6951,7 +6951,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:22.764Z",
+      "lastCheckedAt": "2026-12-20T10:54:05.617Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:38.005Z",
       "hiddenReason": "album_deleted",
@@ -6977,7 +6977,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:24.131Z",
+      "lastCheckedAt": "2026-12-20T10:54:07.560Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:39.508Z",
       "hiddenReason": "album_deleted",
@@ -7003,7 +7003,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:25.354Z",
+      "lastCheckedAt": "2026-12-20T10:54:08.445Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:40.789Z",
       "hiddenReason": "album_deleted",
@@ -7029,7 +7029,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:26.555Z",
+      "lastCheckedAt": "2026-12-20T10:54:09.895Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:43.202Z",
       "hiddenReason": "album_deleted",
@@ -7055,7 +7055,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:27.760Z",
+      "lastCheckedAt": "2026-12-20T10:54:11.304Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:22:44.424Z",
       "hiddenReason": "album_deleted",
@@ -7153,7 +7153,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:29.170Z",
+      "lastCheckedAt": "2026-12-20T10:54:12.752Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:23:10.357Z",
       "hiddenReason": "album_deleted",
@@ -7179,7 +7179,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:30.590Z",
+      "lastCheckedAt": "2026-12-20T10:54:14.058Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:23:11.968Z",
       "hiddenReason": "album_deleted",
@@ -7325,7 +7325,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:31.977Z",
+      "lastCheckedAt": "2026-12-20T10:54:15.580Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:23:55.182Z",
       "hiddenReason": "album_deleted",
@@ -7351,7 +7351,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:33.167Z",
+      "lastCheckedAt": "2026-12-20T10:54:16.934Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:23:56.296Z",
       "hiddenReason": "album_deleted",
@@ -7377,7 +7377,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:34.605Z",
+      "lastCheckedAt": "2026-12-20T10:54:18.500Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:23:57.778Z",
       "hiddenReason": "album_deleted",
@@ -7403,7 +7403,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:35.912Z",
+      "lastCheckedAt": "2026-12-20T10:54:20.472Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:23:59.178Z",
       "hiddenReason": "album_deleted",
@@ -7429,7 +7429,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:37.427Z",
+      "lastCheckedAt": "2026-12-20T10:54:21.304Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:24:01.041Z",
       "hiddenReason": "album_deleted",
@@ -7463,7 +7463,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:38.737Z",
+      "lastCheckedAt": "2026-12-20T10:54:22.592Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:24:05.007Z",
       "hiddenReason": "album_deleted",
@@ -7521,7 +7521,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:40.281Z",
+      "lastCheckedAt": "2026-12-20T10:54:24.163Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:24:18.891Z",
       "hiddenReason": "album_deleted",
@@ -7547,7 +7547,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:41.872Z",
+      "lastCheckedAt": "2026-12-20T10:54:25.680Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:24:19.383Z",
       "hiddenReason": "album_deleted",
@@ -7581,7 +7581,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:43.420Z",
+      "lastCheckedAt": "2026-12-20T10:54:27.147Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:24:23.672Z",
       "hiddenReason": "album_deleted",
@@ -7639,7 +7639,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:44.908Z",
+      "lastCheckedAt": "2026-12-20T10:54:28.516Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:24:43.511Z",
       "hiddenReason": "album_deleted",
@@ -7665,7 +7665,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:46.482Z",
+      "lastCheckedAt": "2026-12-20T10:54:29.855Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:24:45.103Z",
       "hiddenReason": "album_deleted",
@@ -7771,7 +7771,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:47.856Z",
+      "lastCheckedAt": "2026-12-20T10:54:31.402Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:25:13.881Z",
       "hiddenReason": "album_deleted",
@@ -7901,7 +7901,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:49.142Z",
+      "lastCheckedAt": "2026-12-20T10:54:32.875Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:25:52.409Z",
       "hiddenReason": "album_deleted",
@@ -7983,7 +7983,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:50.569Z",
+      "lastCheckedAt": "2026-12-20T10:54:34.379Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:26:15.645Z",
       "hiddenReason": "album_deleted",
@@ -8025,7 +8025,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:51.979Z",
+      "lastCheckedAt": "2026-12-20T10:54:36.241Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:26:21.309Z",
       "hiddenReason": "album_deleted",
@@ -8083,7 +8083,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:53.265Z",
+      "lastCheckedAt": "2026-12-20T10:54:37.271Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:26:37.016Z",
       "hiddenReason": "album_deleted",
@@ -8125,7 +8125,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:54.775Z",
+      "lastCheckedAt": "2026-12-20T10:54:38.652Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:26:45.205Z",
       "hiddenReason": "album_deleted",
@@ -8151,7 +8151,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:56.164Z",
+      "lastCheckedAt": "2026-12-20T10:54:39.788Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:26:46.089Z",
       "hiddenReason": "album_deleted",
@@ -8213,7 +8213,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:57.963Z",
+      "lastCheckedAt": "2026-12-20T10:54:41.078Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:26:52.780Z",
       "hiddenReason": "album_deleted",
@@ -8351,7 +8351,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:47:58.751Z",
+      "lastCheckedAt": "2026-12-20T10:54:42.287Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:27:41.182Z",
       "hiddenReason": "album_deleted",
@@ -8393,7 +8393,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:48:00.046Z",
+      "lastCheckedAt": "2026-12-20T10:54:43.584Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:27:48.969Z",
       "hiddenReason": "album_deleted",
@@ -8475,7 +8475,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:48:01.442Z",
+      "lastCheckedAt": "2026-12-20T10:54:44.849Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:28:10.350Z",
       "hiddenReason": "album_deleted",
@@ -8501,7 +8501,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:48:02.725Z",
+      "lastCheckedAt": "2026-12-20T10:54:46.418Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:28:11.716Z",
       "hiddenReason": "album_deleted",
@@ -8583,7 +8583,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-12T20:48:04.174Z",
+      "lastCheckedAt": "2026-12-20T10:54:47.908Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:28:32.644Z",
       "hiddenReason": "album_deleted",
@@ -8793,7 +8793,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:33.812Z",
+      "lastCheckedAt": "2026-12-20T10:54:49.300Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:29:55.148Z",
       "hiddenReason": "album_deleted",
@@ -8883,7 +8883,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:34.861Z",
+      "lastCheckedAt": "2026-12-20T10:54:50.608Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:30:18.387Z",
       "hiddenReason": "album_deleted",
@@ -8909,7 +8909,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:35.570Z",
+      "lastCheckedAt": "2026-12-20T10:54:52.179Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:30:19.753Z",
       "hiddenReason": "album_deleted",
@@ -9135,7 +9135,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:36.984Z",
+      "lastCheckedAt": "2026-12-20T10:55:08.734Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:31:40.268Z",
       "hiddenReason": "album_deleted",
@@ -9425,7 +9425,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:38.451Z",
+      "lastCheckedAt": "2026-12-20T10:55:09.816Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:33:14.021Z",
       "hiddenReason": "album_deleted",
@@ -9475,7 +9475,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:39.764Z",
+      "lastCheckedAt": "2026-12-20T10:55:11.930Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:33:23.185Z",
       "hiddenReason": "album_deleted",
@@ -9805,7 +9805,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:41.815Z",
+      "lastCheckedAt": "2026-12-20T10:55:12.802Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:35:10.107Z",
       "hiddenReason": "album_deleted",
@@ -9831,7 +9831,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:42.530Z",
+      "lastCheckedAt": "2026-12-20T10:55:14.189Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:35:10.962Z",
       "hiddenReason": "album_deleted",
@@ -9961,7 +9961,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:45.451Z",
+      "lastCheckedAt": "2026-12-20T10:55:15.419Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:35:48.482Z",
       "hiddenReason": "album_deleted",
@@ -10131,7 +10131,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:45.931Z",
+      "lastCheckedAt": "2026-12-20T10:55:16.868Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:36:39.039Z",
       "hiddenReason": "album_deleted",
@@ -10157,7 +10157,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:47.020Z",
+      "lastCheckedAt": "2026-12-20T10:55:18.241Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:36:41.036Z",
       "hiddenReason": "album_deleted",
@@ -10247,7 +10247,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:48.632Z",
+      "lastCheckedAt": "2026-12-20T10:55:20.309Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:37:04.439Z",
       "hiddenReason": "album_deleted",
@@ -10297,7 +10297,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:49.562Z",
+      "lastCheckedAt": "2026-12-20T10:55:20.966Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:37:14.246Z",
       "hiddenReason": "album_deleted",
@@ -10331,7 +10331,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:50.982Z",
+      "lastCheckedAt": "2026-12-20T10:55:22.483Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:37:18.596Z",
       "hiddenReason": "album_deleted",
@@ -10477,7 +10477,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:52.451Z",
+      "lastCheckedAt": "2026-12-20T10:55:23.912Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:38:13.467Z",
       "hiddenReason": "album_deleted",
@@ -10527,7 +10527,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:53.911Z",
+      "lastCheckedAt": "2026-12-20T10:55:25.395Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:38:24.379Z",
       "hiddenReason": "album_deleted",
@@ -10601,7 +10601,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:55.472Z",
+      "lastCheckedAt": "2026-12-20T10:55:26.624Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:38:44.388Z",
       "hiddenReason": "album_deleted",
@@ -10627,7 +10627,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:56.931Z",
+      "lastCheckedAt": "2026-12-20T10:55:28.415Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:38:45.354Z",
       "hiddenReason": "album_deleted",
@@ -10653,7 +10653,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:58.029Z",
+      "lastCheckedAt": "2026-12-20T10:55:29.455Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:38:46.630Z",
       "hiddenReason": "album_deleted",
@@ -10711,7 +10711,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:51:59.472Z",
+      "lastCheckedAt": "2026-12-20T10:55:30.762Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:38:59.443Z",
       "hiddenReason": "album_deleted",
@@ -10737,7 +10737,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:01.211Z",
+      "lastCheckedAt": "2026-12-20T10:55:31.960Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:39:00.383Z",
       "hiddenReason": "album_deleted",
@@ -10763,7 +10763,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:02.125Z",
+      "lastCheckedAt": "2026-12-20T10:55:33.430Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:39:01.715Z",
       "hiddenReason": "album_deleted",
@@ -10813,7 +10813,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:05.193Z",
+      "lastCheckedAt": "2026-12-20T10:55:34.711Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:39:13.015Z",
       "hiddenReason": "album_deleted",
@@ -10839,7 +10839,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:05.617Z",
+      "lastCheckedAt": "2026-12-20T10:55:36.267Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:39:13.298Z",
       "hiddenReason": "album_deleted",
@@ -10865,7 +10865,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:06.821Z",
+      "lastCheckedAt": "2026-12-20T10:55:38.278Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:39:15.574Z",
       "hiddenReason": "album_deleted",
@@ -10971,7 +10971,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:11.027Z",
+      "lastCheckedAt": "2026-12-20T10:55:39.077Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:39:44.534Z",
       "hiddenReason": "album_deleted",
@@ -11029,7 +11029,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:11.351Z",
+      "lastCheckedAt": "2026-12-20T10:55:40.998Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:39:56.791Z",
       "hiddenReason": "album_deleted",
@@ -11055,7 +11055,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:12.828Z",
+      "lastCheckedAt": "2026-12-20T10:55:41.960Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:39:58.384Z",
       "hiddenReason": "album_deleted",
@@ -11345,7 +11345,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:14.094Z",
+      "lastCheckedAt": "2026-12-20T10:55:43.843Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:41:45.826Z",
       "hiddenReason": "album_deleted",
@@ -12075,7 +12075,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:15.794Z",
+      "lastCheckedAt": "2026-12-20T10:55:44.717Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:44:17.690Z",
       "hiddenReason": "album_deleted",
@@ -12109,7 +12109,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:16.694Z",
+      "lastCheckedAt": "2026-12-20T10:55:46.149Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:44:22.097Z",
       "hiddenReason": "album_deleted",
@@ -12135,7 +12135,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:17.950Z",
+      "lastCheckedAt": "2026-12-20T10:55:47.732Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:44:23.429Z",
       "hiddenReason": "album_deleted",
@@ -12169,7 +12169,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:19.536Z",
+      "lastCheckedAt": "2026-12-20T10:55:49.075Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:44:28.169Z",
       "hiddenReason": "album_deleted",
@@ -12219,7 +12219,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:21.401Z",
+      "lastCheckedAt": "2026-12-20T10:55:51.234Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:44:34.965Z",
       "hiddenReason": "album_deleted",
@@ -12253,7 +12253,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:22.106Z",
+      "lastCheckedAt": "2026-12-20T10:55:51.768Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:44:39.428Z",
       "hiddenReason": "album_deleted",
@@ -12279,7 +12279,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:23.708Z",
+      "lastCheckedAt": "2026-12-20T10:55:53.432Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:44:40.849Z",
       "hiddenReason": "album_deleted",
@@ -12345,7 +12345,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:25.180Z",
+      "lastCheckedAt": "2026-12-20T10:55:54.598Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:44:50.126Z",
       "hiddenReason": "album_deleted",
@@ -12892,8 +12892,8 @@
       "hidden": false,
       "consecutiveErrors": 0,
       "history": [],
-      "lastCheckedAt": "2026-12-15T13:35:43.416Z",
-      "lastOkAt": "2026-12-15T13:35:43.416Z"
+      "lastCheckedAt": "2026-12-20T10:58:18.269Z",
+      "lastOkAt": "2026-12-20T10:58:18.269Z"
     },
     "212388810": {
       "status": "ok",
@@ -12963,7 +12963,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:34.634Z",
+      "lastCheckedAt": "2026-12-20T10:55:55.873Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:47:21.385Z",
       "hiddenReason": "album_deleted",
@@ -12989,7 +12989,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:35.082Z",
+      "lastCheckedAt": "2026-12-20T10:55:57.347Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:47:22.652Z",
       "hiddenReason": "album_deleted",
@@ -13015,7 +13015,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:36.794Z",
+      "lastCheckedAt": "2026-12-20T10:55:58.691Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:47:23.961Z",
       "hiddenReason": "album_deleted",
@@ -13257,7 +13257,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:37.931Z",
+      "lastCheckedAt": "2026-12-20T10:55:59.974Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:48:19.264Z",
       "hiddenReason": "album_deleted",
@@ -14603,7 +14603,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:39.266Z",
+      "lastCheckedAt": "2026-12-20T10:56:01.497Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:55:00.255Z",
       "hiddenReason": "album_deleted",
@@ -14637,7 +14637,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:40.739Z",
+      "lastCheckedAt": "2026-12-20T10:56:04.893Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:55:01.549Z",
       "hiddenReason": "album_deleted",
@@ -15495,7 +15495,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:42.358Z",
+      "lastCheckedAt": "2026-12-20T10:56:05.258Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:59:01.591Z",
       "hiddenReason": "album_deleted",
@@ -15657,7 +15657,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:43.515Z",
+      "lastCheckedAt": "2026-12-20T10:56:07.130Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T05:59:58.651Z",
       "hiddenReason": "album_deleted",
@@ -15699,7 +15699,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:45.056Z",
+      "lastCheckedAt": "2026-12-20T10:56:08.067Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:00:05.627Z",
       "hiddenReason": "album_deleted",
@@ -15733,7 +15733,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:46.545Z",
+      "lastCheckedAt": "2026-12-20T10:56:09.322Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:00:09.281Z",
       "hiddenReason": "album_deleted",
@@ -15759,7 +15759,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:47.783Z",
+      "lastCheckedAt": "2026-12-20T10:56:11.246Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:00:10.628Z",
       "hiddenReason": "album_deleted",
@@ -15809,7 +15809,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:49.350Z",
+      "lastCheckedAt": "2026-12-20T10:56:12.227Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:00:20.015Z",
       "hiddenReason": "album_deleted",
@@ -15883,7 +15883,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:50.659Z",
+      "lastCheckedAt": "2026-12-20T10:56:13.726Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:00:38.384Z",
       "hiddenReason": "album_deleted",
@@ -15933,7 +15933,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:52.205Z",
+      "lastCheckedAt": "2026-12-20T10:56:15.222Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:00:48.327Z",
       "hiddenReason": "album_deleted",
@@ -16071,7 +16071,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:54.611Z",
+      "lastCheckedAt": "2026-12-20T10:56:17.039Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:01:36.149Z",
       "hiddenReason": "album_deleted",
@@ -16193,7 +16193,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:55.210Z",
+      "lastCheckedAt": "2026-12-20T10:56:18.130Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:02:14.450Z",
       "hiddenReason": "album_deleted",
@@ -16273,7 +16273,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:56.553Z",
+      "lastCheckedAt": "2026-12-20T10:56:19.538Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:02:33.407Z",
       "hiddenReason": "album_deleted",
@@ -16803,7 +16803,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:57.862Z",
+      "lastCheckedAt": "2026-12-20T10:56:21.519Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:06:26.082Z",
       "hiddenReason": "album_deleted",
@@ -17205,7 +17205,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:52:59.352Z",
+      "lastCheckedAt": "2026-12-20T10:56:22.607Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:09:22.100Z",
       "hiddenReason": "album_deleted",
@@ -17231,7 +17231,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:00.892Z",
+      "lastCheckedAt": "2026-12-20T10:56:23.991Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:09:23.621Z",
       "hiddenReason": "album_deleted",
@@ -17431,7 +17431,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:02.186Z",
+      "lastCheckedAt": "2026-12-20T10:56:25.558Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:10:02.537Z",
       "hiddenReason": "album_deleted",
@@ -17649,7 +17649,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:04.542Z",
+      "lastCheckedAt": "2026-12-20T10:56:26.996Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:11:03.628Z",
       "hiddenReason": "album_deleted",
@@ -17691,7 +17691,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:04.924Z",
+      "lastCheckedAt": "2026-12-20T10:56:28.812Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:11:10.662Z",
       "hiddenReason": "album_deleted",
@@ -17821,7 +17821,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:06.324Z",
+      "lastCheckedAt": "2026-12-20T10:56:29.738Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:11:40.050Z",
       "hiddenReason": "album_deleted",
@@ -17919,7 +17919,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:08.765Z",
+      "lastCheckedAt": "2026-12-20T10:56:31.145Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:11:57.642Z",
       "hiddenReason": "album_deleted",
@@ -18296,8 +18296,8 @@
       "hidden": false,
       "consecutiveErrors": 0,
       "history": [],
-      "lastCheckedAt": "2026-12-15T13:35:03.956Z",
-      "lastOkAt": "2026-12-15T13:35:03.956Z"
+      "lastCheckedAt": "2026-12-20T10:58:00.786Z",
+      "lastOkAt": "2026-12-20T10:58:00.786Z"
     },
     "217356780": {
       "status": "ok",
@@ -18335,7 +18335,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:09.133Z",
+      "lastCheckedAt": "2026-12-20T10:56:32.952Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:12:59.994Z",
       "hiddenReason": "album_deleted",
@@ -18425,7 +18425,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:10.421Z",
+      "lastCheckedAt": "2026-12-20T10:56:34.003Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:13:17.813Z",
       "hiddenReason": "album_deleted",
@@ -18580,8 +18580,8 @@
       "hidden": false,
       "consecutiveErrors": 0,
       "history": [],
-      "lastCheckedAt": "2026-12-15T13:34:28.338Z",
-      "lastOkAt": "2026-12-15T13:34:28.338Z"
+      "lastCheckedAt": "2026-12-20T10:57:47.132Z",
+      "lastOkAt": "2026-12-20T10:57:47.132Z"
     },
     "217630054": {
       "status": "ok",
@@ -18667,7 +18667,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:11.769Z",
+      "lastCheckedAt": "2026-12-20T10:56:35.526Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:13:39.490Z",
       "hiddenReason": "album_deleted",
@@ -18718,8 +18718,8 @@
       "hidden": false,
       "consecutiveErrors": 0,
       "history": [],
-      "lastCheckedAt": "2026-12-15T13:35:50.638Z",
-      "lastOkAt": "2026-12-15T13:35:50.638Z"
+      "lastCheckedAt": "2026-12-20T10:58:21.229Z",
+      "lastOkAt": "2026-12-20T10:58:21.229Z"
     },
     "218703662": {
       "status": "ok",
@@ -18893,7 +18893,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:13.209Z",
+      "lastCheckedAt": "2026-12-20T10:56:36.861Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:14:24.649Z",
       "hiddenReason": "album_deleted",
@@ -18919,7 +18919,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:15.206Z",
+      "lastCheckedAt": "2026-12-20T10:56:38.298Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:14:26.549Z",
       "hiddenReason": "album_deleted",
@@ -18945,7 +18945,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:16.225Z",
+      "lastCheckedAt": "2026-12-20T10:56:39.798Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:14:27.256Z",
       "hiddenReason": "album_deleted",
@@ -19251,7 +19251,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:17.512Z",
+      "lastCheckedAt": "2026-12-20T10:56:41.096Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:15:37.876Z",
       "hiddenReason": "album_deleted",
@@ -19518,8 +19518,8 @@
       "hidden": false,
       "consecutiveErrors": 0,
       "history": [],
-      "lastCheckedAt": "2026-12-15T13:35:11.766Z",
-      "lastOkAt": "2026-12-15T13:35:11.766Z"
+      "lastCheckedAt": "2026-12-20T10:58:03.823Z",
+      "lastOkAt": "2026-12-20T10:58:03.823Z"
     },
     "219695171": {
       "status": "ok",
@@ -19549,7 +19549,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:18.761Z",
+      "lastCheckedAt": "2026-12-20T10:56:42.423Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:17:07.519Z",
       "hiddenReason": "album_deleted",
@@ -19911,7 +19911,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:20.526Z",
+      "lastCheckedAt": "2026-12-20T10:56:43.949Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:17:46.098Z",
       "hiddenReason": "album_deleted",
@@ -19937,7 +19937,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:21.850Z",
+      "lastCheckedAt": "2026-12-20T10:56:45.433Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:17:47.462Z",
       "hiddenReason": "album_deleted",
@@ -19963,7 +19963,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:23.351Z",
+      "lastCheckedAt": "2026-12-20T10:56:46.786Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:17:49.512Z",
       "hiddenReason": "album_deleted",
@@ -20006,8 +20006,8 @@
       "hidden": false,
       "consecutiveErrors": 0,
       "history": [],
-      "lastCheckedAt": "2026-12-15T13:34:56.491Z",
-      "lastOkAt": "2026-12-15T13:34:56.491Z"
+      "lastCheckedAt": "2026-12-20T10:57:57.993Z",
+      "lastOkAt": "2026-12-20T10:57:57.993Z"
     },
     "220896808": {
       "status": "ok",
@@ -20438,7 +20438,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:24.844Z",
+      "lastCheckedAt": "2026-12-20T10:56:48.180Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:19:07.513Z",
       "hiddenReason": "album_deleted",
@@ -20464,7 +20464,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:25.961Z",
+      "lastCheckedAt": "2026-12-20T10:56:49.731Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:19:08.593Z",
       "hiddenReason": "album_deleted",
@@ -20490,7 +20490,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:27.175Z",
+      "lastCheckedAt": "2026-12-20T10:56:51.207Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:19:10.362Z",
       "hiddenReason": "album_deleted",
@@ -20516,7 +20516,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:29.081Z",
+      "lastCheckedAt": "2026-12-20T10:56:52.587Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:19:11.462Z",
       "hiddenReason": "album_deleted",
@@ -20998,7 +20998,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:30.285Z",
+      "lastCheckedAt": "2026-12-20T10:56:54.206Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:21:19.964Z",
       "hiddenReason": "album_deleted",
@@ -21032,7 +21032,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:31.375Z",
+      "lastCheckedAt": "2026-12-20T10:56:55.529Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:21:24.445Z",
       "hiddenReason": "album_deleted",
@@ -21168,7 +21168,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:33.107Z",
+      "lastCheckedAt": "2026-12-20T10:56:56.786Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:21:51.012Z",
       "hiddenReason": "album_deleted",
@@ -21234,7 +21234,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:33.898Z",
+      "lastCheckedAt": "2026-12-20T10:56:58.201Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:22:03.316Z",
       "hiddenReason": "album_deleted",
@@ -21284,7 +21284,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:51.596Z",
+      "lastCheckedAt": "2026-12-20T10:56:59.650Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:22:12.970Z",
       "hiddenReason": "album_deleted",
@@ -21407,8 +21407,8 @@
       "hidden": false,
       "consecutiveErrors": 0,
       "history": [],
-      "lastCheckedAt": "2026-12-15T13:35:19.278Z",
-      "lastOkAt": "2026-12-15T13:35:19.278Z"
+      "lastCheckedAt": "2026-12-20T10:58:06.608Z",
+      "lastOkAt": "2026-12-20T10:58:06.608Z"
     },
     "223119454": {
       "status": "ok",
@@ -21534,7 +21534,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:52.330Z",
+      "lastCheckedAt": "2026-12-20T10:57:00.995Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:22:22.767Z",
       "hiddenReason": "album_deleted",
@@ -22016,7 +22016,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:53.306Z",
+      "lastCheckedAt": "2026-12-20T10:57:02.788Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:23:47.743Z",
       "hiddenReason": "album_deleted",
@@ -22082,7 +22082,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:54.688Z",
+      "lastCheckedAt": "2026-12-20T10:57:03.829Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:23:55.092Z",
       "hiddenReason": "album_deleted",
@@ -22125,8 +22125,8 @@
       "hidden": false,
       "consecutiveErrors": 0,
       "history": [],
-      "lastCheckedAt": "2026-12-15T13:34:35.318Z",
-      "lastOkAt": "2026-12-15T13:34:35.318Z"
+      "lastCheckedAt": "2026-12-20T10:57:49.859Z",
+      "lastOkAt": "2026-12-20T10:57:49.859Z"
     },
     "226669403": {
       "status": "ok",
@@ -22900,7 +22900,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:56.015Z",
+      "lastCheckedAt": "2026-12-20T10:57:05.306Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:28:04.781Z",
       "hiddenReason": "album_deleted",
@@ -22942,7 +22942,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:57.572Z",
+      "lastCheckedAt": "2026-12-20T10:57:06.940Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:28:06.048Z",
       "hiddenReason": "album_deleted",
@@ -23080,7 +23080,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:53:59.512Z",
+      "lastCheckedAt": "2026-12-20T10:57:08.220Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:28:21.328Z",
       "hiddenReason": "album_deleted",
@@ -23106,7 +23106,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:00.479Z",
+      "lastCheckedAt": "2026-12-20T10:57:09.500Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:28:23.053Z",
       "hiddenReason": "album_deleted",
@@ -23388,7 +23388,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:01.770Z",
+      "lastCheckedAt": "2026-12-20T10:57:10.718Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:29:16.282Z",
       "hiddenReason": "album_deleted",
@@ -23798,7 +23798,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:03.354Z",
+      "lastCheckedAt": "2026-12-20T10:57:12.031Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:30:09.826Z",
       "hiddenReason": "album_deleted",
@@ -23864,7 +23864,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:04.610Z",
+      "lastCheckedAt": "2026-12-20T10:57:13.301Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:30:19.753Z",
       "hiddenReason": "album_deleted",
@@ -24489,8 +24489,8 @@
       "hidden": false,
       "consecutiveErrors": 0,
       "history": [],
-      "lastCheckedAt": "2026-12-15T13:34:20.954Z",
-      "lastOkAt": "2026-12-15T13:34:20.954Z"
+      "lastCheckedAt": "2026-12-20T10:57:45.727Z",
+      "lastOkAt": "2026-12-20T10:57:45.727Z"
     },
     "236329000": {
       "status": "ok",
@@ -25262,7 +25262,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:06.084Z",
+      "lastCheckedAt": "2026-12-20T10:57:14.820Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:34:08.711Z",
       "hiddenReason": "album_deleted",
@@ -25368,7 +25368,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:11.392Z",
+      "lastCheckedAt": "2026-12-20T10:57:16.162Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:34:21.516Z",
       "hiddenReason": "album_deleted",
@@ -25895,7 +25895,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:12.667Z",
+      "lastCheckedAt": "2026-12-20T10:57:17.667Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:36:01.836Z",
       "hiddenReason": "album_deleted",
@@ -26346,8 +26346,8 @@
       "hidden": false,
       "consecutiveErrors": 0,
       "history": [],
-      "lastCheckedAt": "2026-12-15T13:34:49.313Z",
-      "lastOkAt": "2026-12-15T13:34:49.313Z"
+      "lastCheckedAt": "2026-12-20T10:57:55.423Z",
+      "lastOkAt": "2026-12-20T10:57:55.423Z"
     },
     "245838941": {
       "status": "ok",
@@ -26426,8 +26426,8 @@
       "hidden": false,
       "consecutiveErrors": 0,
       "history": [],
-      "lastCheckedAt": "2026-12-15T13:34:42.266Z",
-      "lastOkAt": "2026-12-15T13:34:42.266Z"
+      "lastCheckedAt": "2026-12-20T10:57:52.381Z",
+      "lastOkAt": "2026-12-20T10:57:52.381Z"
     },
     "246278943": {
       "status": "ok",
@@ -26777,7 +26777,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:15.378Z",
+      "lastCheckedAt": "2026-12-20T10:57:19.617Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:39:10.539Z",
       "hiddenReason": "album_deleted",
@@ -26811,7 +26811,7 @@
           "detail": "album_deleted"
         }
       ],
-      "lastCheckedAt": "2026-12-13T06:54:27.492Z",
+      "lastCheckedAt": "2026-12-20T10:57:20.596Z",
       "pendingKind": "album_deleted",
       "pendingSince": "2026-10-16T06:39:14.994Z",
       "hiddenReason": "album_deleted",
