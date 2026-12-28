@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T21:57:34.316Z",
+  "generatedAt": "2026-12-28T14:31:40.743Z",
   "totalProducts": 2852,
   "visibleProducts": 2612,
   "byStatus": {
@@ -21,22 +21,21 @@
     "unchecked": 0
   },
   "lastRun": {
-    "startedAt": "2026-12-27T21:27:28.253Z",
-    "finishedAt": "2026-12-27T21:57:34.316Z",
-    "outcome": "time_budget",
+    "startedAt": "2026-12-28T14:19:16.673Z",
+    "finishedAt": "2026-12-28T14:31:40.743Z",
+    "outcome": "ok",
     "selected": 250,
-    "checked": 234,
-    "requests": 468,
+    "checked": 250,
+    "requests": 500,
     "observations": {
-      "exists_valid": 234
+      "exists_valid": 250
     },
     "newProblems": 0,
     "confirmed": 0,
     "repaired": 0,
     "restored": 0,
     "hidden": 0,
-    "suspendedHides": 0,
-    "note": "Time budget reached; the next run continues where this one stopped."
+    "suspendedHides": 0
   },
   "affected": [
     {

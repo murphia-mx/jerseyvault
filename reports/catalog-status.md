@@ -1,6 +1,6 @@
 # Estado del catálogo
 
-Actualizado: 2026-12-27T21:57:34.316Z · Productos: 2852 · En tienda: 2612 · Retirados: 240
+Actualizado: 2026-12-28T14:31:40.743Z · Productos: 2852 · En tienda: 2612 · Retirados: 240
 
 | Estado | Productos | En tienda |
 |---|---:|---:|
@@ -14,9 +14,8 @@ Actualizado: 2026-12-27T21:57:34.316Z · Productos: 2852 · En tienda: 2612 · R
 
 ## Última ejecución
 
-Resultado: **time_budget** · Revisados: 234/250 · Peticiones: 468 · Problemas nuevos: 0 · Confirmados: 0 · Reparados: 0 · Restaurados: 0 · Retirados: 0 · Retiradas suspendidas: 0
+Resultado: **ok** · Revisados: 250/250 · Peticiones: 500 · Problemas nuevos: 0 · Confirmados: 0 · Reparados: 0 · Restaurados: 0 · Retirados: 0 · Retiradas suspendidas: 0
 
-> Time budget reached; the next run continues where this one stopped.
 
 ## Productos afectados
 
